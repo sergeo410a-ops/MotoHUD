@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "urls": {
-    "c6": "https://github.com/sergeo410a-ops/MotoHUD/blob/main/с6.ino.bin",
-    "cyd": "https://github.com/sergeo410a-ops/MotoHUD/blob/main/с6.ino.bin"
+    "c6": "https://github.com/sergeo410a-ops/MotoHUD/raw/refs/heads/main/с6.ino.bin",
+    "cyd": "https://github.com/sergeo410a-ops/MotoHUD/raw/refs/heads/main/cyd.ino.bin"
   }
 }
