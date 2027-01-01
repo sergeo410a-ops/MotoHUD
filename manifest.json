@@ -1,7 +1,23 @@
 {
-  "version": "3.0",
-  "urls": {
-    "c6": "https://github.com/sergeo410a-ops/MotoHUD/raw/refs/heads/main/с6.ino.bin",
-    "cyd": "https://github.com/sergeo410a-ops/MotoHUD/raw/refs/heads/main/cyd.ino.bin"
-  }
+  "version": "3.3",
+  "releases": [
+    {
+      "version": "3.3",
+      "date": "2027-01-01",
+      "notes": "Phone Connected, стабильный BLE",
+      "urls": {
+        "c6": "https://github.com",
+        "cyd": "https://github.com"
+      }
+    },
+    {
+      "version": "3.2",
+      "date": "2026-12-20",
+      "notes": "Предыдущий стабильный релиз",
+      "urls": {
+      "c6": "https://github.com/sergeo410a-ops/MotoHUD/raw/refs/heads/main/с6.ino.bin",
+      "cyd": "https://github.com/sergeo410a-ops/MotoHUD/raw/refs/heads/main/cyd.ino.bin"
+      }
+    }
+  ]
 }
